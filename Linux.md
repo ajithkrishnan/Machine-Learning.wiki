@@ -35,6 +35,7 @@ OpenGL does not have a source code. It is just a set of specifications available
 
 - **python -c 'import tensorflow as tf; print(tf._version_)'** : option **c** terminates the option list and passes the program as a string.
 - **nproc --all** : returns the total number of processors in the CPU (use this with the **make** command)
+- **rm -rf /path/to/directory** : removes write protected files (use this to remove git cloned repositories)
 
 # SYSTEMMD
 
