@@ -14,6 +14,8 @@ The diﬃculties faced by systems relying on hard-coded knowledge suggestthat AI
 
 The performance of simple machine learning algorithms (like logistic regression algorithms) depends on the **representation** of the data. Each piece of information that is used to describe the agent, environment etc. is called a **feature**. The algorithm then learns how each of these features affect the various outcomes. A drawback with this approach is that it cannot influence how these features are defined. If the data set were to be altered (eg. if instead of a doctor's report it was given an MRI scan of the patient, the logistic regression algorithm wouldn't be able to make predictions). The representation of data has a huge impact on the performance of the algorithm as shown by the image below.
 
+![Figure 1.1](https://github.com/ajithkrishnan/Machine-Learning/blob/master/media/figure_1.1.png)
+
 ![Figure 1.1](figure_1.1.png)
 
 The difficulty to accurately define the right features depends on the task. For eg. in speaker recognition, the size of the vocal tract is a good feature to identify if the speaker is a man, woman or a child. But it is difficult to define a feautre when the task is to identify a car from a picture. We could describe wheels as a feature since cars have wheels, but the algorithm might confuse some other part of the image for a wheel (maybe due to its geometry) or might fail to identify the car altogether.
