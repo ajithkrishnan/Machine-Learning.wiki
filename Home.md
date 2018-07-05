@@ -16,5 +16,5 @@ https://github.com/ajithkrishnan/Machine-Learning/wiki/Reinforcement-Learning
 
 ### Deep Reinforcement Learning
 
-https://github.com/ajithkrishnan/Machine-Learning.wiki.git
+https://github.com/ajithkrishnan/Machine-Learning/wiki/Deep-Reinforcement-Learning
 
